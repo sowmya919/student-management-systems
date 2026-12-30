@@ -1,0 +1,143 @@
+.todo-container {
+	height: 90vh;
+	width: 80%;
+	background-color: whitesmoke;
+	border-radius: 15px;
+	box-shadow: 0px 0px 10px 0px orange;
+	padding-bottom: 10px;
+}
+
+.text-container {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	background-color: blue;
+	border-radius: 15px;
+	color: white;
+	padding: 10px;
+}
+
+.no-todos-container {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.not-found {
+	width: 250px;
+	height: 250px;
+}
+
+.main-heading {
+	margin-top: 5px;
+	margin-bottom: 0px;
+	font-family: "Roboto";
+	font-size: 32px;
+	font-weight: 800;
+}
+
+.list-items {
+	padding-left: 0px;
+	display: flex;
+	justify-content: center;
+	gap: 50px;
+	font-family: "Roboto";
+	font-size: 24px;
+}
+
+.input-container {
+	margin-top: 15px;
+	width: 100%;
+	display: flex;
+	justify-content: center;
+}
+
+.input-todo {
+	height: 40px;
+	padding: 5px;
+	width: 80%;
+	cursor: pointer;
+	outline: none;
+	border-radius: 5px;
+	border: solid 3px #b8b6b4;
+	font-family: "Roboto";
+	font-size: 24px;
+	font-weight: 500;
+}
+
+.button-style {
+	font-family: "Roboto";
+	font-size: 24px;
+	padding-top: 0px;
+	padding-bottom: 0px;
+	padding-left: 20px;
+	padding-right: 20px;
+	cursor: pointer;
+	outline: none;
+	margin-left: 10px;
+	border-radius: 10px;
+	background-color: blue;
+	border: 0px;
+	color: white;
+	font-weight: 700;
+}
+
+.count-buttons-container {
+	margin-top: 20px;
+	padding-bottom: 20px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	width: 98%;
+}
+
+.inner-buttons-container {
+	display: flex;
+}
+
+.sort-button {
+	padding-top: 10px;
+	padding-bottom: 10px;
+	font-weight: 400;
+	border-radius: 40px;
+	padding-left: 20px;
+	padding-right: 20px;
+	background-color: white;
+	color: black;
+}
+
+.all {
+	background-color: blue;
+	color: white;
+}
+
+.pending {
+	background-color: orange;
+	color: white;
+}
+
+.completed-btn {
+	background-color: green;
+	color: white;
+}
+
+.save-button {
+	padding-top: 10px;
+	padding-bottom: 10px;
+	font-weight: 400;
+	border-radius: 40px;
+	padding-left: 20px;
+	padding-right: 20px;
+	background-color: green;
+	color: white;
+	margin-bottom: 10px;
+}
+
+.clear-button {
+	background-color: red;
+}
+
+.unordered-container {
+	height: 45vh;
+	overflow-y: scroll;
+}

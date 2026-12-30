@@ -1,0 +1,28 @@
+.not-found-container {
+	text-align: center;
+	margin: 100px auto;
+	padding: 30px;
+}
+
+.not-found-container h1 {
+	font-size: 100px;
+	color: #6c63ff;
+	margin: 0;
+}
+
+.not-found-container h2 {
+	font-size: 30px;
+}
+
+.not-found-container p {
+	color: gray;
+	margin-bottom: 25px;
+}
+
+.not-found-container a {
+	background-color: #6c63ff;
+	color: white;
+	padding: 12px 25px;
+	text-decoration: none;
+	border-radius: 5px;
+}
